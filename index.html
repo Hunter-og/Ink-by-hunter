@@ -1,71 +1,142 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ink.by.hunter | Tattoo Studio Lagos</title>
-<meta name="description" content="Custom tattoos, fine line, realism and color tattoos in Lagos. Book your appointment with ink.by.hunter.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>INK.BY.HUNTER | Tattoo Studio Lagos</title>
+<meta name="description" content="INK.BY.HUNTER – Professional tattoo studio in Lagos. Fine line, realism, portraits and custom 3D color tattoos. Book your appointment today.">
+
 <style>
-:root{--red:#f20d19;--black:#080808;--panel:#151515;--white:#f8f8f8;--muted:#aaa}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button,.btn{border:0;border-radius:30px;padding:13px 21px;background:var(--red);color:white;font-weight:800;cursor:pointer;display:inline-block}button:hover,.btn:hover{filter:brightness(1.12)}.outline{background:transparent;border:1px solid #777}.wrap{width:min(1160px,92%);margin:auto}
-header{position:sticky;top:0;z-index:10;background:#080808ed;border-bottom:1px solid #292929}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-size:27px;font-weight:900;font-style:italic}.brand span{color:var(--red)}nav{display:flex;gap:24px;align-items:center;font-weight:700}nav a:hover{color:var(--red)}.hero{min-height:520px;display:flex;align-items:center;background:linear-gradient(90deg,#050505ef 0%,#050505b8 45%,#05050520 100%),url('assets/ink-by-hunter-hero.png') center/cover no-repeat}.hero-copy{max-width:590px;padding:70px 0}.eyebrow{color:#ff555d;text-transform:uppercase;letter-spacing:4px;font-size:12px;font-weight:bold}.hero h1{font-size:clamp(46px,7vw,78px);line-height:.98;margin:15px 0}.hero h1 span{color:var(--red)}.hero p{font-size:19px;color:#ddd;line-height:1.6}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
-.strip{border-block:1px solid #333;background:#101010;padding:22px 0}.strip .wrap{display:flex;justify-content:space-around;gap:20px;flex-wrap:wrap;font-weight:bold}.strip span{color:var(--red);margin-right:8px}
-section{padding:76px 0}.section-title{text-align:center;margin-bottom:35px}.section-title h2{font-size:36px;margin:0 0 10px}.section-title p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--panel);border:1px solid #292929;border-radius:14px;padding:25px}.card h3{margin:8px 0}.card p{color:#bbb;line-height:1.55}.symbol{font-size:28px;color:var(--red)}
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.tile{min-height:210px;background:linear-gradient(135deg,#292929,#111);border:1px solid #333;border-radius:12px;overflow:hidden;display:flex;align-items:end;padding:18px;background-size:cover;background-position:center}.tile strong{background:#000b;padding:8px 12px;border-radius:8px}.about{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.about-art{min-height:330px;border-radius:16px;background:url('assets/ink-by-hunter-hero.png') center/cover}.about p{color:#ccc;line-height:1.8}
-.booking{background:#121212;border-block:1px solid #333}.form{display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:760px;margin:auto}.form input,.form select,.form textarea,.admin input,.admin textarea,.admin select{width:100%;background:#080808;color:white;border:1px solid #444;border-radius:9px;padding:14px;font:inherit}.form textarea{grid-column:1/-1;min-height:110px}.form button{grid-column:1/-1}.contact-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.contact-box{background:#141414;border:1px solid #303030;padding:24px;border-radius:12px;text-align:center}
-footer{padding:30px 0;border-top:1px solid #333;color:#aaa;text-align:center}.whatsapp-float{position:fixed;right:20px;bottom:20px;background:#16bd62;color:#fff;padding:15px 18px;border-radius:50px;font-weight:bold;box-shadow:0 5px 25px #0008;z-index:9}
-.admin{padding:35px 0;min-height:80vh}.admin-panel{background:#141414;border:1px solid #333;padding:22px;border-radius:14px;margin:15px 0}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin table{width:100%;border-collapse:collapse}.admin td,.admin th{padding:10px;border-bottom:1px solid #333;text-align:left}.hidden{display:none}.note{color:#aaa;font-size:13px;line-height:1.5}.status{color:#69df9b}.danger{background:#6c161b}.admin-actions{display:flex;gap:8px;flex-wrap:wrap}
-@media(max-width:760px){nav{gap:12px;font-size:13px}nav a:nth-child(3),nav a:nth-child(4){display:none}.hero{min-height:490px;background-position:58% center}.hero-copy{padding:55px 0}.cards,.gallery,.contact-grid,.about{grid-template-columns:1fr}.form,.admin-grid{grid-template-columns:1fr}.strip .wrap{justify-content:flex-start}.section-title h2{font-size:29px}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#101010;color:#fff;font-family:Arial,sans-serif}
+a{text-decoration:none;color:inherit}
+header{height:75px;padding:0 7%;display:flex;align-items:center;justify-content:space-between;background:#090909;position:sticky;top:0;z-index:10;border-bottom:1px solid #292929}
+.logo{font-size:25px;font-weight:900;letter-spacing:2px}
+.logo span{color:#e51b23}
+.whatsapp{background:#20c767;color:#fff;padding:12px 19px;border-radius:30px;font-weight:bold}
+.hero{min-height:570px;display:flex;align-items:center;padding:80px 8%;background:linear-gradient(90deg,#000 5%,rgba(0,0,0,.82) 48%,rgba(0,0,0,.25)),url('https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:650px}
+.hero small{color:#ed252c;letter-spacing:5px;font-weight:bold}
+.hero h1{font-size:clamp(43px,8vw,85px);line-height:1.03;margin:20px 0}
+.hero h1 span{color:#ed252c}
+.hero p{color:#ccc;line-height:1.8;font-size:17px;margin-bottom:30px}
+.btn{display:inline-block;padding:15px 25px;background:#e51b23;font-weight:bold;border-radius:4px}
+section{padding:75px 8%}
+.section-title{text-align:center;margin-bottom:40px}
+.section-title small{color:#ed252c;letter-spacing:4px}
+.section-title h2{font-size:38px;margin-top:12px}
+.about{background:#181818;text-align:center}
+.about p{max-width:750px;margin:auto;color:#bbb;line-height:1.9}
+.gallery{background:#101010}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.category h3{margin-bottom:15px;font-size:21px}
+.category h3 span{color:#ed252c}
+.photo{height:290px;overflow:hidden;background:#222;border-radius:5px}
+.photo img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.photo img:hover{transform:scale(1.08)}
+.category p{color:#aaa;font-size:14px;margin-top:12px;line-height:1.6}
+.services{background:#181818}
+.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.service{padding:28px;background:#222;border-bottom:3px solid #e51b23}
+.service h3{margin-bottom:12px}
+.service p{color:#aaa;line-height:1.7}
+.booking{text-align:center;background:linear-gradient(rgba(0,0,0,.85),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1598371839696-5c5bb00bdc28?auto=format&fit=crop&w=1400&q=85') center/cover}
+.booking p{color:#ccc;margin:18px 0 28px}
+footer{text-align:center;padding:30px;background:#080808;color:#888;font-size:13px}
+@media(max-width:750px){
+header{padding:0 5%;height:68px}
+.logo{font-size:19px}
+.hero{min-height:510px;padding:60px 7%}
+.gallery-grid,.service-grid{grid-template-columns:1fr}
+.photo{height:330px}
+section{padding:60px 6%}
+.section-title h2{font-size:30px}
+}
 </style>
 </head>
+
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">ink.by.<span>hunter</span></a><nav><a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#services">Services</a><a href="#about">About</a><a href="#booking">Booking</a><a href="#contact">Contact</a></nav><a class="btn" href="https://wa.me/2349044380377" target="_blank" rel="noopener">WhatsApp</a></div></header>
-<main id="public-site">
-<section class="hero" id="home"><div class="wrap"><div class="hero-copy"><div class="eyebrow">Tattoo studio · Lagos</div><h1>INK YOUR<br><span>STORY.</span></h1><p>Custom tattoo designs made with precision and style. From fine line to bold realism and vibrant colour.</p><div class="actions"><a class="btn" href="#booking">Book an appointment →</a><a class="btn outline" href="#gallery">Explore our work</a></div></div></div></section>
-<div class="strip"><div class="wrap"><div><span>✦</span> Fine Line</div><div><span>✦</span> Realism & Portraits</div><div><span>✦</span> Colour Tattoos</div><div><span>✦</span> Custom Designs</div><div><span>✦</span> Men & Women</div></div></div>
-<section id="services"><div class="wrap"><div class="section-title"><h2>Our Services</h2><p>Thoughtful designs. Professional execution. Your style.</p></div><div class="cards" id="service-list"><article class="card"><div class="symbol">✧</div><h3>Fine Line Tattoos</h3><p>Clean, delicate designs with careful detail.</p></article><article class="card"><div class="symbol">◈</div><h3>Realism & Portraits</h3><p>Detailed black-and-grey and realistic artwork.</p></article><article class="card"><div class="symbol">✿</div><h3>Colour Tattoos</h3><p>Bold colour, custom compositions and modern styles.</p></article></div></div></section>
-<section id="gallery"><div class="wrap"><div class="section-title"><h2>Selected Tattoo Styles</h2><p>A few ideas to inspire your next piece.</p></div><div class="gallery" id="gallery-list"><div class="tile"><strong>Black & Grey</strong></div><div class="tile"><strong>Colour Work</strong></div><div class="tile"><strong>Fine Line</strong></div></div><p class="note" style="text-align:center;margin-top:16px">Gallery photos can be added from your admin panel after connecting your database.</p></div></section>
-<section id="about"><div class="wrap about"><div class="about-art" role="img" aria-label="Tattoo studio artwork"></div><div><div class="eyebrow">About the artist</div><h2>Made to be personal.</h2><p>At ink.by.hunter, every tattoo starts with your idea. We work with you to shape a design that suits your style, placement and vision. Get in touch to discuss your next tattoo in Lagos.</p><a class="btn" href="#booking">Let's plan your tattoo</a></div></div></section>
-<section class="booking" id="booking"><div class="wrap"><div class="section-title"><h2>Book Your Appointment</h2><p>Send your details and we’ll follow up to discuss your design.</p></div><form class="form" id="booking-form"><input name="name" placeholder="Your full name" required><input name="phone" placeholder="Phone / WhatsApp number" required><select name="style" required><option value="">Choose tattoo style</option><option>Fine line</option><option>Realism / Portrait</option><option>Colour tattoo</option><option>Black & grey</option><option>Custom design</option></select><input name="date" type="date" aria-label="Preferred date"><textarea name="details" placeholder="Describe your tattoo idea, size and body placement"></textarea><button type="submit">Send booking request</button><p class="note" id="booking-feedback" style="grid-column:1/-1">Your request will be sent to WhatsApp. Online booking storage can be enabled after setup.</p></form></div></section>
-<section id="contact"><div class="wrap"><div class="section-title"><h2>Find & Contact Us</h2><p>Let’s bring your tattoo idea to life.</p></div><div class="contact-grid"><div class="contact-box"><div class="symbol">⌖</div><h3>Location</h3><p>Lagos, Nigeria</p></div><div class="contact-box"><div class="symbol">◉</div><h3>WhatsApp</h3><p>0904 4380 377</p><a class="btn" href="https://wa.me/2349044380377" target="_blank" rel="noopener">Chat now</a></div><div class="contact-box"><div class="symbol">◷</div><h3>Appointments</h3><p>Message us to discuss availability.</p><a class="btn outline" href="#booking">Book online</a></div></div></div></section>
+
+<header>
+<a href="#" class="logo">INK.<span>BY.</span>HUNTER</a>
+<a class="whatsapp" href="https://wa.me/2349044380377" target="_blank">WhatsApp</a>
+</header>
+
+<main>
+<div class="hero">
+<div class="hero-content">
+<small>WELCOME TO THE ART OF INK</small>
+<h1>YOUR SKIN.<br>YOUR STORY.<br><span>OUR ART.</span></h1>
+<p>Professional tattoo artistry in Lagos. From fine-line details to realistic portraits and custom 3D colour tattoos, we turn your ideas into permanent art.</p>
+<a href="https://wa.me/2349044380377?text=Hello%20INK.BY.HUNTER%2C%20I%20want%20to%20book%20a%20tattoo%20appointment." class="btn">BOOK APPOINTMENT</a>
+</div>
+</div>
+
+<section class="about">
+<div class="section-title">
+<small>ABOUT THE STUDIO</small>
+<h2>MORE THAN JUST INK</h2>
+</div>
+<p>INK.BY.HUNTER is a street-inspired tattoo brand based in Lagos, Nigeria. We specialize in custom tattoo designs, precision fine-line work, realistic portraits and vibrant 3D colour tattoos. Every piece is created with creativity, detail and individuality.</p>
+</section>
+
+<section class="gallery" id="gallery">
+<div class="section-title">
+<small>OUR WORK</small>
+<h2>THE TATTOO GALLERY</h2>
+</div>
+
+<div class="gallery-grid">
+
+<div class="category">
+<h3>01. <span>FINE LINE</span></h3>
+<div class="photo"><img src="https://images.unsplash.com/photo-1590246814883-57c511e3fbd9?auto=format&fit=crop&w=700&q=85" alt="Fine line tattoo example"></div>
+<p>Clean lines, delicate details and minimal artistic expression.</p>
+</div>
+
+<div class="category">
+<h3>02. <span>REALISM</span></h3>
+<div class="photo"><img src="https://images.unsplash.com/photo-1565058379802-bbe93b2f703a?auto=format&fit=crop&w=700&q=85" alt="Realism tattoo example"></div>
+<p>Detailed portraits and lifelike artwork with depth and precision.</p>
+</div>
+
+<div class="category">
+<h3>03. <span>3D COLOUR</span></h3>
+<div class="photo"><img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?auto=format&fit=crop&w=700&q=85" alt="Colour tattoo example"></div>
+<p>Bold colours, creative compositions and dimensional artwork.</p>
+</div>
+
+</div>
+</section>
+
+<section class="services">
+<div class="section-title">
+<small>WHAT WE DO</small>
+<h2>OUR SPECIALTIES</h2>
+</div>
+<div class="service-grid">
+<div class="service"><h3>Fine Line Tattoos</h3><p>Minimalist tattoos, lettering and detailed small designs.</p></div>
+<div class="service"><h3>Realism & Portraits</h3><p>Custom realistic portraits and detailed black-and-grey tattoos.</p></div>
+<div class="service"><h3>Custom 3D Colour</h3><p>Unique colour tattoos with depth, vibrance and character.</p></div>
+</div>
+</section>
+
+<section class="booking">
+<div class="section-title">
+<small>LET'S CREATE SOMETHING</small>
+<h2>READY TO GET INKED?</h2>
+</div>
+<p>Have a design in mind? Contact us to discuss your next tattoo.</p>
+<a class="btn" href="https://wa.me/2349044380377?text=Hello%20INK.BY.HUNTER%2C%20I%20want%20to%20make%20an%20appointment." target="_blank">BOOK YOUR SESSION</a>
+</section>
 </main>
-<section class="admin hidden" id="admin-area"><div class="wrap"><div class="section-title"><h2>Admin Control Panel</h2><p>Manage your tattoo studio website.</p></div><div class="admin-panel" id="login-panel"><h3>Admin sign in</h3><p class="note">Connect your Supabase project and create your admin user to activate secure login.</p><input id="admin-email" type="email" placeholder="Admin email"><input id="admin-password" type="password" placeholder="Password" style="margin-top:10px"><button id="login-btn" style="margin-top:12px">Sign in</button><p id="login-message" class="note"></p></div><div id="dashboard" class="hidden"><div class="admin-panel"><div class="admin-actions"><h3 style="margin-right:auto">Dashboard</h3><button class="outline" id="refresh-btn">Refresh</button><button class="danger" id="logout-btn">Sign out</button></div><p id="connection-status" class="note"></p></div><div class="admin-panel"><h3>Website details</h3><div class="admin-grid"><input id="setting-location" placeholder="Location"><input id="setting-phone" placeholder="WhatsApp display number"><input id="setting-about" placeholder="Short about text" style="grid-column:1/-1"></div><button id="save-settings" style="margin-top:12px">Save details</button></div><div class="admin-panel"><h3>Add gallery image</h3><div class="admin-grid"><input id="gallery-title" placeholder="Image title"><input id="gallery-url" placeholder="Image URL (https://...)"></div><button id="add-gallery" style="margin-top:12px">Add image</button><div id="admin-gallery"></div></div><div class="admin-panel"><h3>Booking requests</h3><div id="booking-list" class="note">No bookings loaded yet.</div></div></div></div></section>
-<footer><div class="wrap">© <span id="year"></span> ink.by.hunter · Tattoo Studio · Lagos, Nigeria <span style="margin-left:12px"><a href="#admin-area" id="admin-link">Admin</a></span></div></footer>
-<a class="whatsapp-float" href="https://wa.me/2349044380377" target="_blank" rel="noopener">☏ WhatsApp</a>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-<script>
-const SUPABASE_URL = "https://gsklzdafvixxottflerq.supabase.co/rest/v1/";
-const SUPABASE_ANON_KEY = "sb_publishable_8gFz0YRDwxBV42bHwf4X5w_zXrpRqt9";
-const phoneIntl = "2349044380377";
-document.getElementById('year').textContent = new Date().getFullYear();
-const form = document.getElementById('booking-form');
-form.addEventListener('submit', e => {
- e.preventDefault(); const d = new FormData(form);
- const msg = `Hello ink.by.hunter! I'd like to request a tattoo appointment.%0AName: ${encodeURIComponent(d.get('name'))}%0APhone: ${encodeURIComponent(d.get('phone'))}%0AStyle: ${encodeURIComponent(d.get('style'))}%0APreferred date: ${encodeURIComponent(d.get('date')||'Flexible')}%0ADetails: ${encodeURIComponent(d.get('details')||'Not provided')}`;
- window.open(`https://wa.me/${phoneIntl}?text=${msg}`,'_blank','noopener'); document.getElementById('booking-feedback').textContent='WhatsApp opened with your booking details. Please press Send in WhatsApp.';
-});
-const adminArea=document.getElementById('admin-area');
-document.getElementById('admin-link').addEventListener('click',e=>{e.preventDefault();document.getElementById('public-site').classList.add('hidden');adminArea.classList.remove('hidden');window.scrollTo(0,0)});
-let sb=null;
-if(window.supabase && SUPABASE_URL.startsWith('https://') && SUPABASE_ANON_KEY!=='YOUR_SUPABASE_ANON_KEY') sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
-const msg=(s)=>document.getElementById('login-message').textContent=s;
-document.getElementById('login-btn').onclick=async()=>{
- if(!sb){msg('Setup needed: add your Supabase project URL and anon key in index.html. Follow SETUP.md.');return}
- const {data,error}=await sb.auth.signInWithPassword({email:document.getElementById('admin-email').value,password:document.getElementById('admin-password').value});
- if(error){msg(error.message);return} showDashboard(data.user);
-};
-async function showDashboard(user){document.getElementById('login-panel').classList.add('hidden');document.getElementById('dashboard').classList.remove('hidden');document.getElementById('connection-status').textContent='Signed in as '+user.email+' · Secure Supabase connection';await loadAdminData()}
-async function loadAdminData(){
- if(!sb)return;
- const [settings,gallery,bookings]=await Promise.all([sb.from('site_settings').select('*').eq('id',1).maybeSingle(),sb.from('gallery').select('*').order('created_at',{ascending:false}),sb.from('bookings').select('*').order('created_at',{ascending:false}).limit(100)]);
- if(settings.data){document.getElementById('setting-location').value=settings.data.location||'Lagos, Nigeria';document.getElementById('setting-phone').value=settings.data.phone||'0904 4380 377';document.getElementById('setting-about').value=settings.data.about||''}
- if(gallery.data){document.getElementById('admin-gallery').innerHTML=gallery.data.map(x=>`<p>${esc(x.title)} — <a href="${esc(x.image_url)}" target="_blank" rel="noopener">view image</a> <button class="danger" onclick="deleteGallery('${x.id}')">Delete</button></p>`).join('')}
- if(bookings.data){document.getElementById('booking-list').innerHTML=bookings.data.length?'<table><tr><th>Name</th><th>Phone</th><th>Style</th><th>Date</th><th>Details</th></tr>'+bookings.data.map(b=>`<tr><td>${esc(b.name)}</td><td>${esc(b.phone)}</td><td>${esc(b.style)}</td><td>${esc(b.preferred_date||'')}</td><td>${esc(b.details||'')}</td></tr>`).join('')+'</table>':'No booking requests yet.'}
-}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-document.getElementById('save-settings').onclick=async()=>{const {error}=await sb.from('site_settings').upsert({id:1,location:document.getElementById('setting-location').value,phone:document.getElementById('setting-phone').value,about:document.getElementById('setting-about').value});alert(error?error.message:'Website details saved.')};
-document.getElementById('add-gallery').onclick=async()=>{const title=document.getElementById('gallery-title').value.trim(),image_url=document.getElementById('gallery-url').value.trim();if(!title||!image_url)return alert('Enter a title and image URL.');const {error}=await sb.from('gallery').insert({title,image_url});if(error)alert(error.message);else{document.getElementById('gallery-title').value='';document.getElementById('gallery-url').value='';loadAdminData()}};
-window.deleteGallery=async id=>{if(!confirm('Delete this gallery item?'))return;const {error}=await sb.from('gallery').delete().eq('id',id);if(error)alert(error.message);else loadAdminData()};
-document.getElementById('refresh-btn').onclick=loadAdminData;
-document.getElementById('logout-btn').onclick=async()=>{await sb.auth.signOut();document.getElementById('dashboard').classList.add('hidden');document.getElementById('login-panel').classList.remove('hidden')};
-</script>
-</body></html>
+
+<footer>
+<p>© 2026 INK.BY.HUNTER — TATTOO STUDIO LAGOS, NIGERIA.</p>
+<p>Art that tells your story.</p>
+</footer>
+
+</body>
+</html>
